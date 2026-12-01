@@ -18991,6 +18991,54 @@
       "source": "x.com",
       "section": "X Bookmarks",
       "date_added": "2026-11-30"
+    },
+    {
+      "key": "highagency.com",
+      "url": "http://www.highagency.com",
+      "title": "High Agency In 30 Minutes",
+      "source": "highagency.com",
+      "section": "Everything I'm Reading",
+      "date_added": "2026-12-01"
+    },
+    {
+      "key": "x.com/lolawajs/status/2127454775335956805?a=ylu_wy8owfri4okafyc",
+      "url": "http://www.x.com/lolawajs/status/2127454775335956805?a=ylu_wy8owfri4okafyc",
+      "title": "Tweet by @lolawajs",
+      "source": "x.com",
+      "section": "Everything I'm Reading",
+      "date_added": "2026-12-01"
+    },
+    {
+      "key": "wired.com/story/palantir-what-the-company-does",
+      "url": "http://www.wired.com/story/palantir-what-the-company-does",
+      "title": "What Does Palantir Actually Do?",
+      "source": "wired.com",
+      "section": "Everything I'm Reading",
+      "date_added": "2026-12-01"
+    },
+    {
+      "key": "x.com/theicahnist/status/2127157208337014784",
+      "url": "http://www.x.com/theicahnist/status/2127157208337014784",
+      "title": "Tweet by @theicahnist",
+      "source": "x.com",
+      "section": "X Bookmarks",
+      "date_added": "2026-12-01"
+    },
+    {
+      "key": "x.com/davewangmia/status/2127308073949884846",
+      "url": "http://www.x.com/davewangmia/status/2127308073949884846",
+      "title": "Tweet by @davewangmia",
+      "source": "x.com",
+      "section": "X Bookmarks",
+      "date_added": "2026-12-01"
+    },
+    {
+      "key": "x.com/charlottetklein/status/2127397362348023868",
+      "url": "http://www.x.com/charlottetklein/status/2127397362348023868",
+      "title": "Tweet by @charlottetklein",
+      "source": "x.com",
+      "section": "X Bookmarks",
+      "date_added": "2026-12-01"
     }
   ]
 }
