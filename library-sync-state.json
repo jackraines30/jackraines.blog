@@ -19143,6 +19143,22 @@
       "source": "x.com",
       "section": "X Bookmarks",
       "date_added": "2026-12-08"
+    },
+    {
+      "key": "nyc.streetsblog.org/2026/12/08/the-man-with-a-thousand-speeding-tickets",
+      "url": "http://nyc.streetsblog.org/2026/12/08/the-man-with-a-thousand-speeding-tickets",
+      "title": "The Man With a Thousand Speeding Tickets - Streetsblog New York City",
+      "source": "nyc.streetsblog.org",
+      "section": "Everything I'm Reading",
+      "date_added": "2026-12-09"
+    },
+    {
+      "key": "x.com/tokumin/status/2130045096527892760",
+      "url": "http://www.x.com/tokumin/status/2130045096527892760",
+      "title": "Tweet by @tokumin",
+      "source": "x.com",
+      "section": "X Bookmarks",
+      "date_added": "2026-12-09"
     }
   ]
 }
