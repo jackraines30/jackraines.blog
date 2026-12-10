@@ -19159,6 +19159,30 @@
       "source": "x.com",
       "section": "X Bookmarks",
       "date_added": "2026-12-09"
+    },
+    {
+      "key": "experimental-history.com/p/life-has-seven-secrets-but-i-can",
+      "url": "http://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+      "title": "Life has seven secrets but I can only remember one at a time",
+      "source": "experimental-history.com",
+      "section": "Everything I'm Reading",
+      "date_added": "2026-12-10"
+    },
+    {
+      "key": "read.technically.dev/p/what-does-mercor-actually-do",
+      "url": "http://read.technically.dev/p/what-does-mercor-actually-do",
+      "title": "What does Mercor actually do?",
+      "source": "read.technically.dev",
+      "section": "Everything I'm Reading",
+      "date_added": "2026-12-10"
+    },
+    {
+      "key": "x.com/zreitano/status/2130678090799919588",
+      "url": "http://www.x.com/zreitano/status/2130678090799919588",
+      "title": "Tweet by @zreitano",
+      "source": "x.com",
+      "section": "X Bookmarks",
+      "date_added": "2026-12-10"
     }
   ]
 }
