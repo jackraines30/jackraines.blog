@@ -19271,6 +19271,22 @@
       "source": "x.com",
       "section": "X Bookmarks",
       "date_added": "2026-12-14"
+    },
+    {
+      "key": "stratechery.com/2026/ai-computers",
+      "url": "http://stratechery.com/2026/ai-computers",
+      "title": "AI Computers",
+      "source": "stratechery.com",
+      "section": "Everything I'm Reading",
+      "date_added": "2026-12-15"
+    },
+    {
+      "key": "nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html?unlocked_article_code=1.x1e.kfaj.fjq4fqa3zpux",
+      "url": "http://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html?unlocked_article_code=1.X1E.kFaJ.fjq4FQa3ZPuX&smid=url-share",
+      "title": "nytimes.com",
+      "source": "nytimes.com",
+      "section": "Everything I'm Reading",
+      "date_added": "2026-12-15"
     }
   ]
 }
