@@ -19287,6 +19287,14 @@
       "source": "nytimes.com",
       "section": "Everything I'm Reading",
       "date_added": "2026-12-15"
+    },
+    {
+      "key": "vanityfair.com/story/pangram-ceo-max-spero-ai-stories",
+      "url": "http://www.vanityfair.com/story/pangram-ceo-max-spero-ai-stories",
+      "title": "Pangram\u2019s CEO Responds to \u201cWitch Hunt\u201d Accusations",
+      "source": "vanityfair.com",
+      "section": "Everything I'm Reading",
+      "date_added": "2026-12-17"
     }
   ]
 }
