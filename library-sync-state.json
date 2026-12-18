@@ -19295,6 +19295,38 @@
       "source": "vanityfair.com",
       "section": "Everything I'm Reading",
       "date_added": "2026-12-17"
+    },
+    {
+      "key": "radar.cloudflare.com/year-in-review/2026",
+      "url": "http://radar.cloudflare.com/year-in-review/2026",
+      "title": "2026 Year in Review \u00b7 Cloudflare Radar",
+      "source": "radar.cloudflare.com",
+      "section": "Everything I'm Reading",
+      "date_added": "2026-12-18"
+    },
+    {
+      "key": "xkcd.com/3338",
+      "url": "http://xkcd.com/3338",
+      "title": "Internet Friends",
+      "source": "xkcd.com",
+      "section": "Everything I'm Reading",
+      "date_added": "2026-12-18"
+    },
+    {
+      "key": "x.com/craigweiss/status/2132712606746202335",
+      "url": "http://www.x.com/craigweiss/status/2132712606746202335",
+      "title": "Tweet by @craigweiss",
+      "source": "x.com",
+      "section": "X Bookmarks",
+      "date_added": "2026-12-18"
+    },
+    {
+      "key": "x.com/byrnehobart/status/2133237412377567539",
+      "url": "http://www.x.com/byrnehobart/status/2133237412377567539",
+      "title": "Tweet by @byrnehobart",
+      "source": "x.com",
+      "section": "X Bookmarks",
+      "date_added": "2026-12-18"
     }
   ]
 }
