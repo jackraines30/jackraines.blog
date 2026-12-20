@@ -19327,6 +19327,22 @@
       "source": "x.com",
       "section": "X Bookmarks",
       "date_added": "2026-12-18"
+    },
+    {
+      "key": "x.com/eladgil/status/2133665154470683001",
+      "url": "http://www.x.com/eladgil/status/2133665154470683001",
+      "title": "Tweet by @eladgil",
+      "source": "x.com",
+      "section": "Everything I'm Reading",
+      "date_added": "2026-12-20"
+    },
+    {
+      "key": "gr.inc/releases/relic",
+      "url": "http://www.gr.inc/releases/relic",
+      "title": "Point-in-Time Models for Navigating the Future",
+      "source": "gr.inc",
+      "section": "Everything I'm Reading",
+      "date_added": "2026-12-20"
     }
   ]
 }
