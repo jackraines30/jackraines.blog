@@ -19407,6 +19407,22 @@
       "source": "x.com",
       "section": "X Bookmarks",
       "date_added": "2026-12-23"
+    },
+    {
+      "key": "propublica.org/article/trump-crypto-transactions-world-liberty-financial",
+      "url": "http://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial",
+      "title": "We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons",
+      "source": "propublica.org",
+      "section": "Everything I'm Reading",
+      "date_added": "2026-12-24"
+    },
+    {
+      "key": "bloomberg.com/news/features/2026-12-23/kalshi-touted-businesses-that-say-they-never-used-its-prediction-markets?accesstoken=eyjhbgcioijiuzi1niisinr5cci6ikpxvcj9.eyjzb3vyy2uioijtdwjzy3jpymvyr2lmdgvkqxj0awnszsisimlhdci6mtc5odaymzk1niwizxhwijoxnzk4nji4nzu2lcjhcnrpy2xlswqioijuuuhwwdbom04wouuwmcisimjjb25uzwn0swqioijcnejdrdi0mzncrem0odfcoeuyrey5ota0otgxnjk2nsj9.m4on5ncabztzjjftcjkp8acq4gqyg1lhc0jxmo-8mag&leadsource=article-gifting",
+      "url": "http://www.bloomberg.com/news/features/2026-12-23/kalshi-touted-businesses-that-say-they-never-used-its-prediction-markets?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODAyMzk1NiwiZXhwIjoxNzk4NjI4NzU2LCJhcnRpY2xlSWQiOiJUUUhWWDBOM04wOUUwMCIsImJjb25uZWN0SWQiOiJCNEJDRDI0MzNCREM0ODFCOEUyREY5OTA0OTgxNjk2NSJ9.m4On5NcABZtzJjfTcJkp8AcQ4GQYg1lHC0JxMO-8Mag&leadSource=article-gifting",
+      "title": "Bloomberg - Are you a robot?",
+      "source": "bloomberg.com",
+      "section": "Everything I'm Reading",
+      "date_added": "2026-12-24"
     }
   ]
 }
