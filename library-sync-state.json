@@ -19471,6 +19471,30 @@
       "source": "x.com",
       "section": "X Bookmarks",
       "date_added": "2026-12-27"
+    },
+    {
+      "key": "arxiv.org/abs/2611.05417",
+      "url": "http://arxiv.org/abs/2611.05417",
+      "title": "Organizing Intelligence",
+      "source": "arxiv.org",
+      "section": "Everything I'm Reading",
+      "date_added": "2026-12-28"
+    },
+    {
+      "key": "theshadowedarchive.substack.com/p/an-existential-guide-to-fighting",
+      "url": "http://theshadowedarchive.substack.com/p/an-existential-guide-to-fighting",
+      "title": "An Existential Guide To: Fighting the Phone and Getting Your Life Back",
+      "source": "theshadowedarchive.substack.com",
+      "section": "Everything I'm Reading",
+      "date_added": "2026-12-28"
+    },
+    {
+      "key": "x.com/holmisthename/status/2137182085467263430",
+      "url": "http://www.x.com/holmisthename/status/2137182085467263430",
+      "title": "Tweet by @holmisthename",
+      "source": "x.com",
+      "section": "X Bookmarks",
+      "date_added": "2026-12-28"
     }
   ]
 }
