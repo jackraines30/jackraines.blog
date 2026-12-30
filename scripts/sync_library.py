@@ -120,7 +120,13 @@ def domain_of(url):
 
 def build_item(candidate, today):
     url = sanitize_url(candidate["source_url"])
+    key = normalize_key(url)
     title = " ".join((candidate.get("title") or "").split())
+    # Sublime sometimes titles a newsletter's web copy with its own URL,
+    # often without the scheme. Use the existing untitled-card fallbacks.
+    if re.fullmatch(r"(?:https?://)?[\w.-]+\.[\w-]+(?:[/?#]\S*)?", title, re.I):
+        if normalize_key(ensure_scheme(title)) == key:
+            title = ""
     handle = tweet_handle(url)
     if handle and (not title or title == "Tweet"):
         title = f"Tweet by @{handle}"
@@ -128,7 +134,7 @@ def build_item(candidate, today):
         title = domain_of(url)
     date_added = candidate.get("date_added") or today
     return {
-        "key": normalize_key(url),
+        "key": key,
         "url": url,
         "title": title,
         "source": domain_of(url),
