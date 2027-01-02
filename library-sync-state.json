@@ -19695,6 +19695,62 @@
       "source": "x.com",
       "section": "X Bookmarks",
       "date_added": "2027-01-01"
+    },
+    {
+      "key": "danwang.co/2026-letter",
+      "url": "http://danwang.co/2026-letter",
+      "title": "2026 letter | Dan Wang",
+      "source": "danwang.co",
+      "section": "Everything I'm Reading",
+      "date_added": "2027-01-02"
+    },
+    {
+      "key": "steve-yegge.medium.com/meet-the-yes-no-machine-62c8fa57ea01",
+      "url": "http://steve-yegge.medium.com/meet-the-yes-no-machine-62c8fa57ea01",
+      "title": "Meet the Yes-No Machine. Happy New Year, and welcome to the\u2026",
+      "source": "steve-yegge.medium.com",
+      "section": "Everything I'm Reading",
+      "date_added": "2027-01-02"
+    },
+    {
+      "key": "spacexsi.com/news/grok-5",
+      "url": "http://spacexsi.com/news/grok-5",
+      "title": "Introducing Grok 5",
+      "source": "spacexsi.com",
+      "section": "Everything I'm Reading",
+      "date_added": "2027-01-02"
+    },
+    {
+      "key": "x.com/jimvandehei/status/2138637988510728246",
+      "url": "http://www.x.com/jimvandehei/status/2138637988510728246",
+      "title": "Tweet by @jimvandehei",
+      "source": "x.com",
+      "section": "Everything I'm Reading",
+      "date_added": "2027-01-02"
+    },
+    {
+      "key": "axios.com/2026/12/09/openai-axios-local-expansion-14-new-markets",
+      "url": "http://www.axios.com/2026/12/09/openai-axios-local-expansion-14-new-markets",
+      "title": "OpenAI funds Axios Local expansion to 14 new markets",
+      "source": "axios.com",
+      "section": "Everything I'm Reading",
+      "date_added": "2027-01-02"
+    },
+    {
+      "key": "theatlantic.com/ideas/2026/12/future-ai-work-ceo/689964",
+      "url": "http://www.theatlantic.com/ideas/2026/12/future-ai-work-ceo/689964",
+      "title": "Your access has been blocked \u2013 The Atlantic",
+      "source": "theatlantic.com",
+      "section": "Everything I'm Reading",
+      "date_added": "2027-01-02"
+    },
+    {
+      "key": "x.com/tweetoferic/status/2138789805790281955?wn=-6dwcxmamsoo4uvzs-q",
+      "url": "http://www.x.com/tweetoferic/status/2138789805790281955?wn=-6dwcxmamsoo4uvzs-q",
+      "title": "Tweet by @tweetoferic",
+      "source": "x.com",
+      "section": "Everything I'm Reading",
+      "date_added": "2027-01-02"
     }
   ]
 }
